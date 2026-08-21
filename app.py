@@ -1186,8 +1186,35 @@ elif menu == "Performance Review":
         unsafe_allow_html=True
     )
 
-    st.write(
-        "Complete the performance evaluation for the selected employee."
+    st.markdown(
+        '<div style="'
+        'background: #EAF8FC; '
+        'padding: 20px; '
+        'border-radius: 14px; '
+        'border-left: 5px solid #0096C7; '
+        'margin-bottom: 25px;">'
+
+        '<h3 style="'
+        'color: #03045E; '
+        'margin: 0 0 8px 0;">'
+
+        '👋 Welcome, Manager!'
+
+        '</h3>'
+
+        '<p style="'
+        'color: #023E8A; '
+        'margin: 0; '
+        'line-height: 1.6;">'
+
+        "You're about to complete an employee performance review. "
+        "Please evaluate the employee's performance based on the criteria "
+        "below and provide constructive feedback to support their development."
+
+        '</p>'
+
+        '</div>',
+        unsafe_allow_html=True
     )
 
 
